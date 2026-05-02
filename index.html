@@ -1,0 +1,131 @@
+
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; list-style: none; text-decoration: none; }
+  .page { font-family: var(--font-sans); background: var(--color-background-tertiary); min-height: 600px; }
+
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #111;
+    padding: 0 2rem;
+    height: 60px;
+  }
+  header h1 { color: #fff; font-size: 22px; font-weight: 500; letter-spacing: 2px; }
+  header nav ul { display: flex; gap: 24px; }
+  header nav ul li a { color: rgba(255,255,255,0.75); font-size: 14px; transition: color 0.2s; }
+  header nav ul li a:hover { color: #fff; }
+
+  .layout {
+    display: flex;
+    gap: 0;
+    min-height: 500px;
+  }
+
+  aside {
+    width: 220px;
+    min-width: 220px;
+    background: #1a1a1a;
+    padding: 1.5rem 1.25rem;
+  }
+  aside h2 { color: #fff; font-size: 15px; font-weight: 500; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 0.75rem; }
+  aside p { color: rgba(255,255,255,0.5); font-size: 13px; line-height: 1.6; margin-bottom: 1rem; }
+  aside ul { display: flex; flex-direction: column; gap: 4px; }
+  aside ul li {
+    color: rgba(255,255,255,0.7);
+    font-size: 14px;
+    padding: 6px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.15s;
+  }
+  aside ul li:hover { background: rgba(255,255,255,0.08); color: #fff; }
+
+  main {
+    flex: 1;
+    padding: 1.5rem;
+    background: var(--color-background-secondary);
+  }
+  main h2 {
+    font-size: 18px;
+    font-weight: 500;
+    color: var(--color-text-primary);
+    margin-bottom: 1rem;
+  }
+
+  .all-images {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 10px;
+  }
+  .all-images div {
+    border-radius: 8px;
+    overflow: hidden;
+    aspect-ratio: 1;
+    background: var(--color-background-primary);
+  }
+  .all-images img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.25s;
+  }
+  .all-images div:hover img { transform: scale(1.05); }
+
+  footer {
+    background: #111;
+    padding: 1rem 2rem;
+    text-align: center;
+  }
+  footer p { color: rgba(255,255,255,0.5); font-size: 13px; }
+</style>
+
+<div class="page">
+  <header>
+    <h1>LOGO</h1>
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Gallery</a></li>
+        <li><a href="#">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="layout">
+    <aside>
+      <h2>Categories</h2>
+      <p>Browse images by category to find what you're looking for.</p>
+      <ul>
+        <li>Nature</li>
+        <li>Architecture</li>
+        <li>People</li>
+        <li>Abstract</li>
+        <li>Travel</li>
+      </ul>
+    </aside>
+
+    <main>
+      <h2>Popular images</h2>
+      <div class="all-images">
+        <div><img src="https://picsum.photos/600/400?random=1" alt="Gallery image 1"></div>
+        <div><img src="https://picsum.photos/600/400?random=2" alt="Gallery image 2"></div>
+        <div><img src="https://picsum.photos/600/400?random=3" alt="Gallery image 3"></div>
+        <div><img src="https://picsum.photos/600/400?random=4" alt="Gallery image 4"></div>
+        <div><img src="https://picsum.photos/600/400?random=5" alt="Gallery image 5"></div>
+        <div><img src="https://picsum.photos/600/400?random=6" alt="Gallery image 6"></div>
+        <div><img src="https://picsum.photos/600/400?random=7" alt="Gallery image 7"></div>
+        <div><img src="https://picsum.photos/600/400?random=8" alt="Gallery image 8"></div>
+        <div><img src="https://picsum.photos/600/400?random=9" alt="Gallery image 9"></div>
+        <div><img src="https://picsum.photos/600/400?random=10" alt="Gallery image 10"></div>
+        <div><img src="https://picsum.photos/600/400?random=11" alt="Gallery image 11"></div>
+        <div><img src="https://picsum.photos/600/400?random=12" alt="Gallery image 12"></div>
+      </div>
+    </main>
+  </div>
+
+  <footer>
+    <p>© 2026 Gallery. All rights reserved.</p>
+  </footer>
+</div>
